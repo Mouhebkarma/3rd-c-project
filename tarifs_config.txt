@@ -1,0 +1,5 @@
+# Format: nom|capacite|tarif_horaire|equipements
+Salle Atlas|8|45.00|Videoprojecteur, Tableau blanc, Wi-Fi
+Salle Carthage|16|80.00|Ecran 4K, Visioconference, Climatisation
+Salle Innovation|6|35.00|TV HDMI, Tableau magnetique, Cafe
+Open Space Pro|25|110.00|Sono, 2 Ecrans, Micros, Wi-Fi Fibre
