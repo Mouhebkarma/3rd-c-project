@@ -1,0 +1,9 @@
+# Compiled binaries and objects
+*.exe
+*.o
+*.out
+gestion_reservations
+
+# Runtime generated data
+reservations.txt
+factures/
